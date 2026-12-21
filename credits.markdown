@@ -24,6 +24,7 @@ Trusted maintainers who share ownership of Mapbase.
 #### Collaborators
 
 * **Wazanator**
+* **agrastiOs**
 
 #### Discord Moderators
 
